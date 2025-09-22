@@ -1,0 +1,5 @@
+py -3.11 -m venv venvee
+.\venv\Scripts\Activate.ps1
+python.exe -m pip install --upgrade pip
+E:\sih2025\thecode\gps-risk-engine\venv\Scripts\python.exe -m pip install --upgrade pip setuptools wheel
+OR python -m pip install --upgrade pip setuptools wheel.

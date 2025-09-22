@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corridor-001", 
+        "name": "Main Trek Route",
+        "width_meters": 50
+      },
+      "geometry": {
+        "type": "LineString", 
+        "coordinates": [
+          [75.7870, 26.9110],
+          [75.7880, 26.9115],
+          [75.7890, 26.9120],
+          [75.7900, 26.9125]
+        ]
+      }
+    }
+  ]
+}
